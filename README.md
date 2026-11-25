@@ -41,6 +41,7 @@ And once I understand it, I build it again, better than before.
 - **[website-erffan](https://github.com/erffanhub-00/website-erffan)** — My personal website and blog, built with Astro 5 and Tailwind, Persian RTL, served from Cloudflare Workers. Live at [website-erffan.erffanhub.workers.dev](https://website-erffan.erffanhub.workers.dev).
 - **[Website-Status-Checker](https://github.com/erffanhub-00/Website-Status-Checker)** — Lightweight live status page: checks a list of sites every 30 seconds and shows up/down at a glance.
 - **[gist-sync](https://github.com/erffanhub-00/gist-sync)** — Manage all your GitHub Gists from one folder: arrow-key menu, auto sync with pull, real changes only, bilingual README.
+- **[blood-test-explainer](https://github.com/erffanhub-00/blood-test-explainer)** — Upload a lab sheet (PDF or photo) and get each result explained in simple Persian — using only the numbers on the sheet. Multi-strategy range extraction, zero-AI parsing for text PDFs, staged pipeline with a 120s budget. Live at [blood-test-explainer.erffanhub.workers.dev](https://blood-test-explainer.erffanhub.workers.dev).
 
 ---
 
@@ -94,6 +95,7 @@ on [Telegram](https://t.me/erffan_hub) or [X](https://x.com/Erffanhub_00).
 -  نسخه زنده: [website-erffan.erffanhub.workers.dev](https://website-erffan.erffanhub.workers.dev).
 - **[Website-Status-Checker](https://github.com/erffanhub-00/Website-Status-Checker)** — صفحه وضعیت سبک و زنده: هر ۳۰ ثانیه لیستی از سایت‌ها رو چک می‌کنه و بالا/پایین بودنشون رو نشون می‌ده.
 - **[gist-sync](https://github.com/erffanhub-00/gist-sync)** — مدیریت همه گیست‌های گیت‌هاب از یه پوشه: منوی کلیدجهتی، سینک خودکار با پول، فقط تغییرات واقعی، ریدمی دوزبانه.
+- **[blood-test-explainer](https://github.com/erffanhub-00/blood-test-explainer)** — برگه آزمایش (PDF یا عکس) را بفرستید تا هر نتیجه به فارسی ساده توضیح داده شود — فقط با اعداد روی همان برگه. استخراج چندمرحله‌ای بازه، پارس PDF بدون AI، خط لوله مرحله‌ای. نسخه زنده: [blood-test-explainer.erffanhub.workers.dev](https://blood-test-explainer.erffanhub.workers.dev).
 
 ---
 
