@@ -35,20 +35,35 @@ And once I understand it, I build it again, better than before.
 
 ## 🚀 Projects
 
-- **[erffanhub-bot](https://github.com/erffanhub-00/erffanhub-bot)** — Public Telegram file-library bot on Telegram Serverless: force-join channel + group, request files by ID or search, premium files with wallet.
-- **[server-tester](https://github.com/erffanhub-00/server-tester)** — Multi-protocol network tester in PowerShell: Ping, TCP, HTTP and DNS, with real TLS validation and JSON/CSV output.
-- **[Network-Ping-Pro](https://github.com/erffanhub-00/Network-Ping-Pro)** — Python CLI for network diagnostics: ICMP, TCP and HTTP checks, latency and packet loss, with a 0–100 health score.
-- **[website-erffan](https://github.com/erffanhub-00/website-erffan)** — My personal website and blog, built with Astro 5 and Tailwind, Persian RTL, served from Cloudflare Workers. Live at [website-erffan.erffanhub.workers.dev](https://website-erffan.erffanhub.workers.dev).
-- **[Website-Status-Checker](https://github.com/erffanhub-00/Website-Status-Checker)** — Lightweight live status page: checks a list of sites every 30 seconds and shows up/down at a glance.
+- **[net-tester](https://github.com/erffanhub-00/net-tester)** — Go GUI network tester merging my two older network tools: live ping with graph and stats, editable categories and targets, bulk import and a ranking tab. Windows first.
+- **[blood-test-explainer](https://github.com/erffanhub-00/blood-test-explainer)** — Upload a lab sheet (PDF or photo) and get each result explained in simple Persian — using only the numbers on the sheet, no diagnosis, no treatment advice. Live at [blood-test-explainer.erffanhub.workers.dev](https://blood-test-explainer.erffanhub.workers.dev).
+- **[cheat-terminal](https://github.com/erffanhub-00/cheat-terminal)** — Search Linux, PowerShell, Docker and Git cheat sheets from the terminal. Go, SQLite and Bubbletea, with release binaries.
+- **[web-cheat-terminal](https://github.com/erffanhub-00/web-cheat-terminal)** — The same cheat sheets in the browser: live search, categories, favourites and history, no install. Live at [web-cheat-terminal.erffanhub.workers.dev](https://web-cheat-terminal.erffanhub.workers.dev).
+- **[KeyLayoutFixer-Ultimate](https://github.com/erffanhub-00/KeyLayoutFixer-Ultimate)** — Cross-platform Persian/English keyboard layout converter: a `klf` terminal tool plus a tray mode with a global hotkey, mapping verified against ISIRI 9147.
 - **[gist-sync](https://github.com/erffanhub-00/gist-sync)** — Manage all your GitHub Gists from one folder: arrow-key menu, auto sync with pull, real changes only, bilingual README.
-- **[blood-test-explainer](https://github.com/erffanhub-00/blood-test-explainer)** — Upload a lab sheet (PDF or photo) and get each result explained in simple Persian — using only the numbers on the sheet. Multi-strategy range extraction, zero-AI parsing for text PDFs, staged pipeline with a 120s budget. Live at [blood-test-explainer.erffanhub.workers.dev](https://blood-test-explainer.erffanhub.workers.dev).
+- **[worker-auto-deploy](https://github.com/erffanhub-00/worker-auto-deploy)** — One shared auto-deploy flow for Cloudflare Workers: onboard a repo with one workflow run, then code pushes to `main` deploy themselves. Docs-only pushes deploy nothing.
+- **[erffanhub-bot](https://github.com/erffanhub-00/erffanhub-bot)** — Public Telegram file-library bot: request files by ID or search by name, premium files with wallet payments by receipt, owner dashboard.
+- **[website-erffan](https://github.com/erffanhub-00/website-erffan)** — This portfolio site itself: TypeScript Cloudflare Worker + D1, English main and Persian second, projects and gists synced from GitHub. Live at [website-erffan.erffanhub.workers.dev](https://website-erffan.erffanhub.workers.dev).
+- **[Website-Status-Checker](https://github.com/erffanhub-00/Website-Status-Checker)** — Lightweight live status page: checks a list of sites and shows up/down at a glance. Live on [GitHub Pages](https://erffanhub-00.github.io/Website-Status-Checker/).
+
+### Legacy
+
+- **[server-tester](https://github.com/erffanhub-00/server-tester)** — PowerShell network tester (Ping, TCP, HTTP, DNS, real TLS validation). Legacy: merged into net-tester, kept for the record.
+- **[Network-Ping-Pro](https://github.com/erffanhub-00/Network-Ping-Pro)** — Python CLI network diagnostics with a 0–100 health score. Legacy: merged into net-tester, kept for the record.
+
+---
+
+## 🧰 Stack
+
+Go · Python · PowerShell · TypeScript / JavaScript · Cloudflare Workers + D1 · GitHub Actions · SQLite · Linux / Omarchy · Networking · Telegram bots
 
 ---
 
 ## 🌱 Currently
 
-- 🔭 Professionalizing my GitHub repos — structure, tests, docs, the works
-- 🏥 Building **Darouchi**, a doctor–patient website for a real client
+- 🔧 Building network and terminal tools, and keeping my GitHub repos clean, tested and documented
+- 📝 Writing bilingual cheat sheets and guides as gists
+- 🐧 Living on Linux (Omarchy) and learning it properly, one broken thing at a time
 
 ---
 
@@ -88,21 +103,35 @@ on [Telegram](https://t.me/erffan_hub) or [X](https://x.com/Erffanhub_00).
 
 ## 🚀 پروژه‌ها
 
-- **[erffanhub-bot](https://github.com/erffanhub-00/erffanhub-bot)** — بات عمومی کتابخانه فایل تلگرام روی Telegram Serverless: عضویت اجباری کانال + گروه، درخواست فایل با آی‌دی یا جست‌وجو، فایل‌های پریمیوم با کیف پول.
-- **[server-tester](https://github.com/erffanhub-00/server-tester)** — تست‌کننده شبکه چندپروتکله با PowerShell: پینگ، TCP، HTTP و DNS، با اعتبارسنجی واقعی TLS و خروجی JSON/CSV.
-- **[Network-Ping-Pro](https://github.com/erffanhub-00/Network-Ping-Pro)** — ابزار خط فرمان پایتون برای عیب‌یابی شبکه: بررسی ICMP و TCP و HTTP، تأخیر و افت بسته، با امتیاز سلامت ۰ تا ۱۰۰.
-- **[website-erffan](https://github.com/erffanhub-00/website-erffan)** — وب‌سایت و وبلاگ شخصی من با Astro 5 و Tailwind، روی Cloudflare Workers.
--  نسخه زنده: [website-erffan.erffanhub.workers.dev](https://website-erffan.erffanhub.workers.dev).
-- **[Website-Status-Checker](https://github.com/erffanhub-00/Website-Status-Checker)** — صفحه وضعیت سبک و زنده: هر ۳۰ ثانیه لیستی از سایت‌ها رو چک می‌کنه و بالا/پایین بودنشون رو نشون می‌ده.
-- **[gist-sync](https://github.com/erffanhub-00/gist-sync)** — مدیریت همه گیست‌های گیت‌هاب از یه پوشه: منوی کلیدجهتی، سینک خودکار با پول، فقط تغییرات واقعی، ریدمی دوزبانه.
-- **[blood-test-explainer](https://github.com/erffanhub-00/blood-test-explainer)** — برگه آزمایش (PDF یا عکس) را بفرستید تا هر نتیجه به فارسی ساده توضیح داده شود — فقط با اعداد روی همان برگه. استخراج چندمرحله‌ای بازه، پارس PDF بدون AI، خط لوله مرحله‌ای. نسخه زنده: [blood-test-explainer.erffanhub.workers.dev](https://blood-test-explainer.erffanhub.workers.dev).
+- **[net-tester](https://github.com/erffanhub-00/net-tester)** — ابزار گرافیکی تست شبکه با Go که دو ابزار قدیمی شبکه‌ام را ادغام می‌کند: پینگ زنده با نمودار و آمار، دسته‌بندی و هدف‌های قابل ویرایش، ایمپورت دسته‌ای و تب رتبه‌بندی. اول ویندوز.
+- **[blood-test-explainer](https://github.com/erffanhub-00/blood-test-explainer)** — برگه آزمایش (PDF یا عکس) را بفرستید تا هر نتیجه به فارسی ساده توضیح داده شود — فقط با اعداد روی همان برگه، بدون تشخیص و بدون توصیه درمان. نسخه زنده: [blood-test-explainer.erffanhub.workers.dev](https://blood-test-explainer.erffanhub.workers.dev).
+- **[cheat-terminal](https://github.com/erffanhub-00/cheat-terminal)** — جست‌وجوی چیت‌شیت‌های لینوکس، پاورشل، داکر و گیت از ترمینال. با Go و SQLite و Bubbletea، همراه با باینری‌های ریلیز.
+- **[web-cheat-terminal](https://github.com/erffanhub-00/web-cheat-terminal)** — همان چیت‌شیت‌ها در مرورگر: جست‌وجوی زنده، دسته‌بندی، علاقه‌مندی‌ها و تاریخچه، بدون نصب. نسخه زنده: [web-cheat-terminal.erffanhub.workers.dev](https://web-cheat-terminal.erffanhub.workers.dev).
+- **[KeyLayoutFixer-Ultimate](https://github.com/erffanhub-00/KeyLayoutFixer-Ultimate)** — تبدیل‌کننده چیدمان صفحه‌کلید فارسی و انگلیسی، کراس‌پلتفرم: ابزار ترمینالی `klf` و حالت tray با کلید میانبر سراسری؛ جدول تبدیل با استاندارد ISIRI 9147 بررسی شده است.
+- **[gist-sync](https://github.com/erffanhub-00/gist-sync)** — مدیریت همه گیست‌های گیت‌هاب از یک پوشه: منوی کلیدجهتی، سینک خودکار با پول، فقط تغییرات واقعی، ریدمی دوزبانه.
+- **[worker-auto-deploy](https://github.com/erffanhub-00/worker-auto-deploy)** — یک جریان دیپلوی خودکار مشترک برای ورکرهای کلودفلر: هر ریپو با یک اجرای ورک‌فلو وصل می‌شود و بعد پوش کد به `main` خودش دیپلوی می‌شود. پوشی که فقط مستندات را عوض کند دیپلوی نمی‌شود.
+- **[erffanhub-bot](https://github.com/erffanhub-00/erffanhub-bot)** — ربات عمومی کتابخانه فایل تلگرام: درخواست فایل با شماره یا جست‌وجوی نام، فایل‌های پریمیوم با پرداخت رسیدی و داشبورد مالک.
+- **[website-erffan](https://github.com/erffanhub-00/website-erffan)** — خود همین سایت پورتفولیو: Cloudflare Worker با TypeScript و دیتابیس D1، انگلیسی اصلی و فارسی دوم، با سینک پروژه‌ها و گیست‌ها از گیت‌هاب. نسخه زنده: [website-erffan.erffanhub.workers.dev](https://website-erffan.erffanhub.workers.dev).
+- **[Website-Status-Checker](https://github.com/erffanhub-00/Website-Status-Checker)** — صفحه وضعیت سبک و زنده: لیستی از سایت‌ها را چک می‌کند و بالا یا پایین بودنشان را نشان می‌دهد. نسخه زنده روی [GitHub Pages](https://erffanhub-00.github.io/Website-Status-Checker/).
+
+### قدیمی‌ها
+
+- **[server-tester](https://github.com/erffanhub-00/server-tester)** — تست‌کننده شبکه با PowerShell (پینگ، TCP، HTTP، DNS و اعتبارسنجی واقعی TLS). قدیمی است: در net-tester ادغام شد و برای سابقه مانده است.
+- **[Network-Ping-Pro](https://github.com/erffanhub-00/Network-Ping-Pro)** — ابزار خط فرمان پایتون برای عیب‌یابی شبکه با امتیاز سلامت ۰ تا ۱۰۰. قدیمی است: در net-tester ادغام شد و برای سابقه مانده است.
+
+---
+
+## 🧰 استک
+
+Go · پایتون · پاورشل · تایپ‌اسکریپت / جاوااسکریپت · Cloudflare Workers + D1 · GitHub Actions · SQLite · لینوکس / اومارچی · شبکه · ربات تلگرام
 
 ---
 
 ## 🌱 درحال‌حاضر
 
-- 🔭 دارم ریپوهام رو درست‌وحسابی مرتب می‌کنم — ساختار، تست، داک
-- 🏥 دارم **داروچی** رو می‌سازم؛ سایت دکتر و بیمار برای یه مشتری واقعی
+- 🔧 ساختن ابزارهای شبکه و ترمینال و تمیز، تست‌شده و مستند نگه داشتن ریپوهای گیت‌هابم
+- 📝 نوشتن چیت‌شیت‌ها و راهنماهای دوزبانه به شکل گیست
+- 🐧 زندگی روی لینوکس (اومارچی) و یاد گرفتن درست‌وحسابی آن، هر بار با یک چیز خراب
 
 ---
 
