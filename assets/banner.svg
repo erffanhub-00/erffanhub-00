@@ -1,6 +1,88 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset=".55" stop-color="#160b2e"/><stop offset="1" stop-color="#031b12"/></linearGradient>
-<linearGradient id="tx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7CFF6B"/><stop offset=".5" stop-color="#00E5FF"/><stop offset="1" stop-color="#E879F9"/></linearGradient></defs>
-<rect width="1200" height="300" fill="url(#bg)"/>
-<text x="600" y="172" text-anchor="middle" font-family="monospace" font-size="84" font-weight="900" fill="url(#tx)" letter-spacing="8">ERFFAN HUB</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816">
+        <animate attributeName="stop-color" values="#050816;#0a1030;#050816" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset=".55" stop-color="#160b2e">
+        <animate attributeName="stop-color" values="#160b2e;#24104d;#160b2e" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#031b12">
+        <animate attributeName="stop-color" values="#031b12;#06301e;#031b12" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="tx" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7CFF6B"/>
+      <stop offset=".5" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#E879F9"/>
+      <animate attributeName="x1" values="0;.35;0" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;1.35;1" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity=".38"/>
+      <stop offset=".55" stop-color="#B026FF" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#B026FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="nameClip">
+      <text x="600" y="168" text-anchor="middle" font-family="monospace" font-size="88" font-weight="900" letter-spacing="8">ERFFAN HUB</text>
+    </clipPath>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <ellipse cx="600" cy="150" rx="430" ry="118" fill="url(#glow)">
+    <animate attributeName="rx" values="400;470;400" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".65;1;.65" dur="5s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <g fill="#ffffff">
+    <circle cx="150" cy="62" r="2.4" opacity=".25"><animate attributeName="opacity" values=".1;.9;.1" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="265" cy="225" r="2" opacity=".25"><animate attributeName="opacity" values=".8;.1;.8" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="48" r="1.8" opacity=".25"><animate attributeName="opacity" values=".1;.8;.1" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="795" cy="42" r="2.2" opacity=".25"><animate attributeName="opacity" values=".7;.1;.7" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="965" cy="232" r="2" opacity=".25"><animate attributeName="opacity" values=".1;.9;.1" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="1065" cy="78" r="2.6" opacity=".25"><animate attributeName="opacity" values=".9;.15;.9" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="90" cy="180" r="1.7" opacity=".25"><animate attributeName="opacity" values=".1;.7;.1" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1115" cy="190" r="1.8" opacity=".25"><animate attributeName="opacity" values=".6;.1;.6" dur="3.1s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <g fill="#7CFF6B">
+    <circle cx="330" cy="255" r="2.2" opacity=".3">
+      <animate attributeName="cy" values="262;238;262" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".15;.75;.15" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="885" cy="55" r="2.2" opacity=".3">
+      <animate attributeName="cy" values="48;72;48" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".7;.15;.7" dur="7s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="600" y="168" text-anchor="middle" font-family="monospace" font-size="88" font-weight="900" letter-spacing="8" fill="url(#tx)" filter="url(#soft)">
+    ERFFAN HUB
+    <animate attributeName="opacity" values=".92;1;.92" dur="4s" repeatCount="indefinite"/>
+  </text>
+
+  <g clip-path="url(#nameClip)">
+    <rect x="-320" y="60" width="240" height="150" fill="url(#sweep)" transform="skewX(-18)">
+      <animate attributeName="x" values="-420;1420;-420" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="360" y="205" width="480" height="4" rx="2" fill="url(#tx)" opacity=".9">
+    <animate attributeName="width" values="300;520;300" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="450;340;450" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".45;1;.45" dur="5s" repeatCount="indefinite"/>
+  </rect>
 </svg>
