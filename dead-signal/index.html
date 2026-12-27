@@ -263,6 +263,20 @@ function bfsNext(from,targets){
   }
   return null;
 }
+
+function checkEnemyCollision(now){
+  if(state!=='PLAYING'||now-lastHit<=CFG.damageCooldown)return;
+  const hit=enemies.some(e=>
+    (e.x===player.x&&e.y===player.y)||
+    (e.x===player.px&&e.y===player.py&&e.px===player.x&&e.py===player.y));
+  if(!hit)return;
+  lastHit=now;energy-=CFG.damage;shake=reduced?0:8;
+  floaters.push({x:player.x,y:player.y-1,text:'-'+CFG.damage+' ENERGY',t:now,color:'#f85149'});
+  burst(player.x,player.y,'#f85149',16);
+  AudioMan.hurt();updateHud();
+  if(energy<=0)gameOver();
+}
+
 function moveEnemies(now){
   for(const e of enemies){
     e.px=e.x;e.py=e.y;
@@ -272,13 +286,7 @@ function moveEnemies(now){
     if(next){e.x=next.x;e.y=next.y;}
     // NULL eats the trail it steps on
     trail=trail.filter(s=>!(s.x===e.x&&s.y===e.y));
-    if(e.x===player.x&&e.y===player.y&&now-lastHit>CFG.damageCooldown){
-      lastHit=now;energy-=CFG.damage;shake=reduced?0:8;
-      floaters.push({x:player.x,y:player.y-1,text:'-'+CFG.damage+' ENERGY',t:now,color:'#f85149'});
-      burst(player.x,player.y,'#f85149',16);
-      AudioMan.hurt();updateHud();
-      if(energy<=0)return gameOver();
-    }
+    checkEnemyCollision(now);
   }
 }
 
@@ -295,6 +303,8 @@ function stepPlayer(now){
   trail.push({x:player.x,y:player.y,t:now});
   player.x=nx;player.y=ny;
 
+  checkEnemyCollision(now);
+  if(state!=='PLAYING')return;
   tryCloseLoop(now);
 
   const pi=packets.findIndex(p=>p.x===player.x&&p.y===player.y);
