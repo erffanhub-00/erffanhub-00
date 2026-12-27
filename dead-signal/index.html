@@ -17,16 +17,16 @@
   h1{font-size:clamp(22px,6vw,32px);letter-spacing:4px}
   h1 span{color:#3fb950}
   .sub{color:#8b949e;font-size:11px;letter-spacing:3px;margin-top:-6px}
-  .hud{width:min(96vw,480px);display:flex;justify-content:space-between;align-items:center;gap:8px;
+  .hud{width:min(96vw,520px);display:flex;justify-content:space-between;align-items:center;gap:8px;
        font-size:clamp(12px,3.6vw,15px)}
   .hud b{color:#3fb950}
   .hud .time b{color:#58a6ff}
-  .energy{width:min(96vw,480px);height:8px;background:#161b22;border:1px solid #30363d;border-radius:99px;overflow:hidden}
+  .energy{width:min(96vw,520px);height:8px;background:#161b22;border:1px solid #30363d;border-radius:99px;overflow:hidden}
   .energy i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#238636,#3fb950);
             border-radius:99px;transition:width .25s}
   .energy.low i{background:linear-gradient(90deg,#b62324,#f85149)}
-  .arenaWrap{position:relative;width:min(96vw,480px,calc(100dvh - 330px));min-width:260px;aspect-ratio:1}
-  @media (hover:hover) and (pointer:fine){.arenaWrap{width:min(96vw,480px,calc(100dvh - 210px))}}
+  .arenaWrap{position:relative;width:min(96vw,520px,calc(100dvh - 350px));min-width:250px;aspect-ratio:1}
+  @media (min-width:1100px) and (pointer:fine){.arenaWrap{width:min(96vw,520px,calc(100dvh - 220px))}}
   canvas{position:absolute;inset:0;width:100%;height:100%;display:block;background:#010409;
          border:1px solid #30363d;border-radius:14px;touch-action:none;
          box-shadow:0 20px 55px rgba(0,0,0,.55),0 0 40px rgba(63,185,80,.06)}
@@ -39,7 +39,7 @@
   .overlay .stats{color:#8b949e;font-size:13px;line-height:2}
   .overlay .stats b{color:#e6edf3}
   .record{color:#3fb950;font-weight:700;letter-spacing:2px}
-  .row{width:min(96vw,480px);display:flex;gap:10px}
+  .row{width:min(96vw,520px);display:flex;gap:10px}
   button{font:inherit;font-weight:700;border-radius:12px;cursor:pointer;border:1px solid #30363d}
   button:focus-visible{outline:2px solid #58a6ff;outline-offset:2px}
   .primary{flex:1;background:#238636;color:#fff;border:0;font-size:17px;padding:14px;
@@ -47,13 +47,13 @@
   .primary:active{background:#2ea043;transform:scale(.98)}
   .ghost{background:#161b22;color:#e6edf3;font-size:14px;padding:14px 16px}
   .ghost:active{transform:scale(.98)}
-  .pad{display:grid;grid-template-columns:repeat(3,72px);grid-template-rows:repeat(3,64px);gap:7px}
+  .pad{display:grid;grid-template-columns:repeat(3,88px);grid-template-rows:repeat(3,70px);gap:8px}
   .pad button{background:#161b22;color:#e6edf3;font-size:24px;border-radius:14px}
   .pad button:active{background:#238636}
   .up{grid-column:2}.left{grid-column:1;grid-row:2}.right{grid-column:3;grid-row:2}.down{grid-column:2;grid-row:3}
-  @media (hover:hover) and (pointer:fine){.pad{display:none}}
+  @media (min-width:1100px) and (pointer:fine){.pad{display:none}}
   .hint{color:#8b949e;font-size:12px;letter-spacing:1px;text-align:center}
-  @media (hover:none){.hint{display:none}}
+  @media (max-width:1099px){.hint{display:none}}
   .foot{font-size:12px;color:#8b949e}
   .foot a{color:#58a6ff;text-decoration:none}
 </style>
@@ -98,7 +98,7 @@
 'use strict';
 /* ============ Configuration ============ */
 const CFG={
-  N:20, session:60, trailLife:4000, trailLifeLate:3000,
+  N:19, session:60, trailLife:4000, trailLifeLate:3000,
   playerStep:145, comboScore:[0,10,30,60,100,200],
   packetTarget:11, damage:25, damageCooldown:1500
 };
@@ -111,6 +111,30 @@ const store={
 };
 const key=(x,y)=>x+','+y;
 const rand=n=>(Math.random()*n)|0;
+const MAZE=[
+"###################",
+"#........#........#",
+"#.##.###.#.###.##.#",
+"#.................#",
+"#.##.#.#####.#.##.#",
+"#....#...#...#....#",
+"####.###.#.###.####",
+"####.#.......#.####",
+"####.#.##.##.#.####",
+"........#.#........",
+"####.#.#####.#.####",
+"####.#.......#.####",
+"####.#.#####.#.####",
+"#........#........#",
+"#.##.###.#.###.##.#",
+"#..#...........#..#",
+"##.#.#.#####.#.#.##",
+"#....#...#...#....#",
+"###################"];
+const MAZE_WALLS=new Set();
+MAZE.forEach((row,y)=>[...row].forEach((c,x)=>{if(c==='#')MAZE_WALLS.add(key(x,y));}));
+function isWall(x,y){return x<0||x>=CFG.N||y<0||y>=CFG.N?y!==9:MAZE_WALLS.has(key(x,y));}
+
 
 /* ============ Audio ============ */
 const AudioMan={
@@ -146,7 +170,7 @@ function emptyCell(){
   for(let i=0;i<200;i++){
     const c={x:rand(CFG.N),y:rand(CFG.N)},k=key(c.x,c.y);
     if(player&&player.x===c.x&&player.y===c.y)continue;
-    if(walls&&walls.has(k))continue;
+    if(MAZE_WALLS.has(k))continue;
     if(packets&&packets.some(p=>p.x===c.x&&p.y===c.y))continue;
     if(enemies&&enemies.some(e=>e.x===c.x&&e.y===c.y))continue;
     if(energyNode&&energyNode.x===c.x&&energyNode.y===c.y)continue;
@@ -156,14 +180,14 @@ function emptyCell(){
   return {x:0,y:0};
 }
 function reset(){
-  player={x:10,y:10,px:10,py:10};
+  player={x:9,y:15,px:9,py:15};
   dir={x:1,y:0};queue=[];
-  trail=[];packets=[];walls=new Set();enemies=[];
+  trail=[];packets=[];walls=new Set(MAZE_WALLS);enemies=[];
   energyNode=null;portals=[];floaters=[];particles=[];pulses=[];
   score=0;energy=100;elapsed=0;lastHit=-9999;portalCd=0;
   recovered=0;largestCombo=0;shake=0;phase=0;stepAcc=0;enemyAcc=0;
   for(let i=0;i<CFG.packetTarget;i++)packets.push(emptyCell());
-  enemies.push({x:2,y:2,px:2,py:2});
+  enemies.push({x:9,y:8,px:9,py:8});
   updateHud();
 }
 function phaseOf(t){return t<15?0:t<30?1:t<45?2:3;}
@@ -192,7 +216,7 @@ function tryCloseLoop(now){
   if(idx<0||trail.length-idx<8)return;               // too small / just reversed
   if(now-trail[idx].t<700)return;                   // accidental immediate touch
   const loopSegs=trail.slice(idx);
-  const boundary=new Set(loopSegs.map(s=>key(s.x,s.y)));
+  const boundary=new Set([...loopSegs.map(s=>key(s.x,s.y)),...walls]);
   boundary.add(key(player.x,player.y));
   const inside=enclosedCells(boundary);
   if(!inside.size)return;
@@ -231,7 +255,8 @@ function bfsNext(from,targets){
       return cur;
     }
     for(const d of[{x:1,y:0},{x:-1,y:0},{x:0,y:1},{x:0,y:-1}]){
-      const n={x:c.x+d.x,y:c.y+d.y},k=key(n.x,n.y);
+      let nx2=c.x+d.x;const ny2=c.y+d.y;if(ny2===9)nx2=(nx2+CFG.N)%CFG.N;
+      const n={x:nx2,y:ny2},k=key(n.x,n.y);
       if(n.x<0||n.y<0||n.x>=N||n.y>=N||seen.has(k)||walls.has(k))continue;
       seen.add(k);prev.set(k,c);q.push(n);
     }
@@ -263,7 +288,8 @@ function stepPlayer(now){
     const d=queue.shift();
     if(!(d.x===-dir.x&&d.y===-dir.y)){dir=d;break;}
   }
-  const nx=player.x+dir.x,ny=player.y+dir.y;
+  let nx=player.x+dir.x;const ny=player.y+dir.y;
+  if(ny===9&&(nx<0||nx>=CFG.N))nx=(nx+CFG.N)%CFG.N;      // side tunnel
   if(nx<0||ny<0||nx>=CFG.N||ny>=CFG.N||walls.has(key(nx,ny)))return; // wait at wall
   player.px=player.x;player.py=player.y;
   trail.push({x:player.x,y:player.y,t:now});
@@ -301,16 +327,10 @@ function stepPlayer(now){
 function onPhase(p,now){
   if(p===1&&enemies.length<2){
     const c=emptyCell();enemies.push({x:c.x,y:c.y,px:c.x,py:c.y});
-    floaters.push({x:10,y:2,text:'SECOND NULL DETECTED',t:now,color:'#f85149'});
+    floaters.push({x:9,y:2,text:'SECOND NULL DETECTED',t:now,color:'#f85149'});
   }
-  if(p===2){
-    for(let i=0;i<10;i++){
-      const c=emptyCell();
-      if(Math.abs(c.x-player.x)+Math.abs(c.y-player.y)>4)walls.add(key(c.x,c.y));
-    }
-    floaters.push({x:10,y:2,text:'FIREWALLS ONLINE',t:now,color:'#d29922'});
-  }
-  if(p===3)floaters.push({x:10,y:2,text:'NETWORK COLLAPSING',t:now,color:'#f85149'});
+  if(p===2)floaters.push({x:9,y:2,text:'FIREWALL SURGE — NULLS FASTER',t:now,color:'#d29922'});
+  if(p===3)floaters.push({x:9,y:2,text:'NETWORK COLLAPSING',t:now,color:'#f85149'});
 }
 
 /* ============ Effects ============ */
@@ -457,10 +477,10 @@ function draw(now,dt){
     for(const k of p.cells){const [x,y]=k.split(',').map(Number);ctx.fillRect(x*S,y*S,S,S);}
   }
   // walls
-  ctx.fillStyle='#30363d';
   for(const k of walls){const [x,y]=k.split(',').map(Number);
-    ctx.beginPath();ctx.roundRect(x*S+2,y*S+2,S-4,S-4,4);ctx.fill();
-    ctx.strokeStyle='rgba(210,153,34,.5)';ctx.lineWidth=1;ctx.stroke();}
+    ctx.fillStyle='#101826';
+    ctx.beginPath();ctx.roundRect(x*S+1.5,y*S+1.5,S-3,S-3,S*0.22);ctx.fill();
+    ctx.strokeStyle='rgba(63,185,80,.45)';ctx.lineWidth=1.4;ctx.stroke();}
   // portals
   for(const p of portals){
     const cx=p.x*S+S/2,cy=p.y*S+S/2,r=S*0.36*(1+0.12*Math.sin(now/180));
@@ -472,8 +492,8 @@ function draw(now,dt){
   for(const p of packets){
     const pulse=1+0.15*Math.sin(now/240+p.x+p.y);
     ctx.fillStyle='#3fb950';ctx.shadowColor='rgba(63,185,80,.8)';ctx.shadowBlur=S*0.45;
-    const s=S*0.42*pulse;
-    ctx.fillRect(p.x*S+S/2-s/2,p.y*S+S/2-s/2,s,s);
+    const s=S*0.3*pulse;
+    ctx.beginPath();ctx.arc(p.x*S+S/2,p.y*S+S/2,s/2,0,7);ctx.fill();
   }
   ctx.shadowBlur=0;
   if(energyNode){
