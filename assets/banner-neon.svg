@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#030712"/>
+      <stop offset=".5" stop-color="#12082b"/>
+      <stop offset="1" stop-color="#02140d"/>
+    </linearGradient>
+    <linearGradient id="tx" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7CFF6B"/>
+      <stop offset=".45" stop-color="#00E5FF"/>
+      <stop offset=".75" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#E879F9"/>
+      <animate attributeName="x1" values="-.2;.25;-.2" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values=".8;1.25;.8" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="orbG" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#7CFF6B" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#7CFF6B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbP" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#E879F9" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#E879F9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbC" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="nameClip">
+      <text x="600" y="182" text-anchor="middle" font-family="monospace" font-size="94" font-weight="900" letter-spacing="9">ERFFAN HUB</text>
+    </clipPath>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+
+  <circle cx="210" cy="70" r="190" fill="url(#orbG)">
+    <animate attributeName="cx" values="170;300;170" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="60;110;60" dur="11s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1010" cy="250" r="210" fill="url(#orbP)">
+    <animate attributeName="cx" values="1050;920;1050" dur="13s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="265;205;265" dur="13s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="620" cy="160" r="250" fill="url(#orbC)">
+    <animate attributeName="r" values="220;285;220" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".6;1;.6" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <path d="M-40 255 C 180 195, 340 300, 560 248 S 950 190, 1240 252" fill="none" stroke="#7CFF6B" stroke-width="3" opacity=".55" stroke-linecap="round">
+    <animate attributeName="d" values="M-40 255 C 180 195, 340 300, 560 248 S 950 190, 1240 252;M-40 238 C 200 292, 360 205, 580 262 S 930 285, 1240 232;M-40 255 C 180 195, 340 300, 560 248 S 950 190, 1240 252" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M-40 282 C 220 228, 420 318, 640 272 S 980 222, 1240 280" fill="none" stroke="#00E5FF" stroke-width="3" opacity=".5" stroke-linecap="round">
+    <animate attributeName="d" values="M-40 282 C 220 228, 420 318, 640 272 S 980 222, 1240 280;M-40 266 C 240 312, 430 238, 660 288 S 960 300, 1240 262;M-40 282 C 220 228, 420 318, 640 272 S 980 222, 1240 280" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <path d="M-40 62 C 200 112, 400 18, 620 66 S 980 118, 1240 58" fill="none" stroke="#E879F9" stroke-width="3" opacity=".45" stroke-linecap="round">
+    <animate attributeName="d" values="M-40 62 C 200 112, 400 18, 620 66 S 980 118, 1240 58;M-40 80 C 220 28, 410 104, 640 52 S 960 30, 1240 78;M-40 62 C 200 112, 400 18, 620 66 S 980 118, 1240 58" dur="10s" repeatCount="indefinite"/>
+  </path>
+
+  <g fill="#ffffff">
+    <circle cx="120" cy="120" r="2.6"><animate attributeName="opacity" values=".15;1;.15" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="52" r="2"><animate attributeName="opacity" values="1;.15;1" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="500" cy="268" r="2.2"><animate attributeName="opacity" values=".15;.9;.15" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="46" r="2.4"><animate attributeName="opacity" values=".9;.15;.9" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="940" cy="128" r="2"><animate attributeName="opacity" values=".15;1;.15" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="1090" cy="205" r="2.6"><animate attributeName="opacity" values="1;.2;1" dur="3.3s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <g>
+    <circle r="4" fill="#ffffff">
+      <animateMotion dur="7s" repeatCount="indefinite" path="M-30 90 L 520 18"/>
+      <animate attributeName="opacity" values="0;1;0" keyTimes="0;.25;1" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M-90 102 L-30 90" stroke="#00E5FF" stroke-width="3" stroke-linecap="round" opacity=".7">
+      <animateTransform attributeName="transform" type="translate" values="0 0;550 -72" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.8;0" keyTimes="0;.25;1" dur="7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <text x="600" y="182" text-anchor="middle" font-family="monospace" font-size="94" font-weight="900" letter-spacing="9" fill="url(#tx)" filter="url(#soft)">
+    ERFFAN HUB
+    <animate attributeName="opacity" values=".93;1;.93" dur="4s" repeatCount="indefinite"/>
+  </text>
+
+  <g clip-path="url(#nameClip)">
+    <rect x="-340" y="70" width="260" height="170" fill="url(#sweep)" transform="skewX(-18)">
+      <animate attributeName="x" values="-460;1460;-460" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="14" y="14" width="1172" height="292" rx="26" fill="none" stroke="url(#tx)" stroke-width="3" stroke-dasharray="26 18" opacity=".85">
+    <animate attributeName="stroke-dashoffset" values="0;-352" dur="14s" repeatCount="indefinite"/>
+  </rect>
+</svg>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Erffan Hub" width="100%" />
+<img src="assets/banner-neon.svg" alt="Erffan Hub" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2200&pause=700&color=7CFF6B&center=true&vCenter=true&width=760&lines=Crazy+for+computers.+Born+to+build.;I+take+systems+apart+to+understand+them.;Then+I+rebuild+them+cleaner+and+better.;Network+tools+%C2%B7+Telegram+bots+%C2%B7+Workers" alt="Typing intro" />
 
