@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner-minimal.svg" alt="Erffan Hub" width="100%" />
+<img src="assets/banner-jellykit.svg" alt="Erffan Hub" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2200&pause=700&color=7CFF6B&center=true&vCenter=true&width=760&lines=Crazy+for+computers.+Born+to+build.;I+take+systems+apart+to+understand+them.;Then+I+rebuild+them+cleaner+and+better.;Network+tools+%C2%B7+Telegram+bots+%C2%B7+Workers" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2200&pause=700&color=111111&center=true&vCenter=true&width=760&lines=Crazy+for+computers.+Born+to+build.;I+take+systems+apart+to+understand+them.;Then+I+rebuild+them+cleaner+and+better.;Network+tools+%C2%B7+Telegram+bots+%C2%B7+Workers" alt="Typing intro" />
 
 [![Telegram](https://img.shields.io/badge/Telegram-erffan__hub-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/erffan_hub)
 [![X](https://img.shields.io/badge/X-@Erffanhub__00-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Erffanhub_00)
