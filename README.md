@@ -15,12 +15,12 @@
 
 ---
 
-## 🐍 Terminal Snake
+## 📡 DEAD SIGNAL
 
 > I take systems apart to understand them — then rebuild them better.
-> And sometimes, I just play snake in the terminal.
+> And sometimes, I rescue a dying network in 60 seconds.
 
-**[▶ Play Terminal Snake](https://erffanhub-00.github.io/erffanhub-00/game/)** — eat the packets 📦, grab the bonus icons ✈️ 🤖 📡 🐧, don't bite yourself. Every level gets faster. Beat my score and share yours in the [Telegram community](https://t.me/erffan_hub).
+**[▶ Play DEAD SIGNAL](https://erffanhub-00.github.io/erffanhub-00/dead-signal/)** — my own 60-second arcade game. You are the last active signal in a collapsing network: collect data packets, close signal loops around them for combo scores, and don't let NULL follow your trail. Works on phone, tablet and laptop. Beat my score and share yours in the [Telegram community](https://t.me/erffan_hub).
 
 ## 🚀 Featured Worlds
 
@@ -181,9 +181,9 @@ Like taking systems apart too? Say hi on [Telegram](https://t.me/erffan_hub) or 
 [🇬🇧 **English**](#-player-one) | 🇮🇷 **فارسی**
 
 > سیستم‌ها رو باز می‌کنم تا بفهمم چطور کار می‌کنن، بعد بهتر از قبل می‌سازمشون.
-> و گاهی هم فقط توی ترمینال مار بازی می‌کنم.
+> و گاهی هم توی ۶۰ ثانیه یه شبکه‌ی در حال فروپاشی رو نجات میدم.
 
-**[▶ مار ترمینالی رو بازی کن](https://erffanhub-00.github.io/erffanhub-00/game/)** — پکت‌ها رو بخور 📦، آیکون‌های جایزه رو بگیر ✈️ 🤖 📡 🐧 و به خودت نزن. هر مرحله سریع‌تر میشه. رکوردت رو توی [کامینیوتی تلگرام](https://t.me/erffan_hub) به اشتراک بذار.
+**[▶ DEAD SIGNAL رو بازی کن](https://erffanhub-00.github.io/erffanhub-00/dead-signal/)** — بازی آرکید خودم، ۶۰ ثانیه‌ای. تو آخرین سیگنال فعال یه شبکه‌ی در حال فروپاشی هستی: پکت‌های اطلاعاتی رو جمع کن، دورشون حلقه‌ی سیگنال ببند و امتیاز کمبو بگیر، و نذار NULL رد مسیرت رو بگیره. روی گوشی، تبلت و لپ‌تاپ کار می‌کنه. رکوردت رو توی [کامینیوتی تلگرام](https://t.me/erffan_hub) به اشتراک بذار.
 
 ## 🚀 پروژه‌های منتخب
 
