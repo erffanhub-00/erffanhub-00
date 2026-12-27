@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-neon.svg" alt="Erffan Hub" width="100%" />
+<img src="assets/banner-minimal.svg" alt="Erffan Hub" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2200&pause=700&color=7CFF6B&center=true&vCenter=true&width=760&lines=Crazy+for+computers.+Born+to+build.;I+take+systems+apart+to+understand+them.;Then+I+rebuild+them+cleaner+and+better.;Network+tools+%C2%B7+Telegram+bots+%C2%B7+Workers" alt="Typing intro" />
 
@@ -15,14 +15,12 @@
 
 ---
 
-## 🕹️ Player One
+## 🐍 Terminal Snake
 
-> I can't just use something without knowing how it works.
-> I open it, take it apart, break it — then rebuild it better.
+> I take systems apart to understand them — then rebuild them better.
+> And sometimes, I just play snake in the terminal.
 
-| 🔧 Network Tools | 🤖 Telegram Bots | ☁️ Cloudflare Workers | 🔄 Automation |
-| :---: | :---: | :---: | :---: |
-| diagnostics that keep working | tools people actually use | fast apps on the free tier | deploys that run themselves |
+**[▶ Play Terminal Snake](https://erffanhub-00.github.io/erffanhub-00/game/)** — eat the packets 📦, grab the bonus icons ✈️ 🤖 📡 🐧, don't bite yourself. Every level gets faster. Beat my score and share yours in the [Telegram community](https://t.me/erffan_hub).
 
 ## 🚀 Featured Worlds
 
@@ -182,12 +180,10 @@ Like taking systems apart too? Say hi on [Telegram](https://t.me/erffan_hub) or 
 
 [🇬🇧 **English**](#-player-one) | 🇮🇷 **فارسی**
 
-> نمی‌تونم یه چیزی رو فقط استفاده کنم؛ باید بدونم چطور کار می‌کنه.
-> بازش می‌کنم، تکه‌تکه‌اش می‌کنم، خرابش می‌کنم — بعد بهتر از قبل می‌سازمش.
+> سیستم‌ها رو باز می‌کنم تا بفهمم چطور کار می‌کنن، بعد بهتر از قبل می‌سازمشون.
+> و گاهی هم فقط توی ترمینال مار بازی می‌کنم.
 
-| 🔧 ابزار شبکه | 🤖 ربات تلگرام | ☁️ ورکر کلودفلر | 🔄 اتوماسیون |
-| :---: | :---: | :---: | :---: |
-| عیب‌یابیِ همیشه سر پا | ابزارهایی که واقعاً استفاده می‌شن | اپ‌های سریع روی پلن رایگان | دیپلوی‌هایی که خودشون اجرا می‌شن |
+**[▶ مار ترمینالی رو بازی کن](https://erffanhub-00.github.io/erffanhub-00/game/)** — پکت‌ها رو بخور 📦، آیکون‌های جایزه رو بگیر ✈️ 🤖 📡 🐧 و به خودت نزن. هر مرحله سریع‌تر میشه. رکوردت رو توی [کامینیوتی تلگرام](https://t.me/erffan_hub) به اشتراک بذار.
 
 ## 🚀 پروژه‌های منتخب
 
