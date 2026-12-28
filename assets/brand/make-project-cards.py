@@ -3,7 +3,7 @@
 import html
 from pathlib import Path
 
-OUT = Path("/tmp/profile-cards/assets/cards")
+OUT = Path("/tmp/profile-cards2/assets/cards")
 OUT.mkdir(parents=True, exist_ok=True)
 
 # slug, title, subtitle, button, pastel, motif
@@ -28,19 +28,19 @@ PROJECTS = [
 
 for i, (slug, title, sub, btn, pastel, motif) in enumerate(PROJECTS, 1):
     t, s, m = html.escape(title), html.escape(sub), html.escape(motif)
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
-  <rect width="1200" height="520" fill="#EEE9DF"/>
-  <rect x="56" y="56" width="1088" height="408" rx="36" fill="#111111"/>
-  <rect x="40" y="40" width="1088" height="408" rx="36" fill="#FFFDF5" stroke="#111111" stroke-width="7"/>
-  <text x="90" y="118" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="26" font-weight="700" fill="#5a544a">{i:02d} / Selected work</text>
-  <text x="90" y="205" font-family="'Archivo Black','Arial Black',sans-serif" font-size="58" font-weight="900" fill="#111111">{t}</text>
-  <text x="90" y="268" font-family="Tahoma,sans-serif" font-size="27" font-weight="700" fill="#5a544a">{s}</text>
-  <rect x="96" y="326" width="210" height="72" rx="36" fill="#111111"/>
-  <rect x="90" y="320" width="210" height="72" rx="36" fill="#B8E6B8" stroke="#111111" stroke-width="5"/>
-  <text x="195" y="368" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="30" font-weight="800" fill="#111111">{btn} ↗</text>
-  <rect x="760" y="110" width="300" height="300" rx="28" fill="#0B2E2A" stroke="#111111" stroke-width="6"/>
-  <circle cx="910" cy="260" r="120" fill="{pastel}" stroke="#111111" stroke-width="5"/>
-  <text x="910" y="292" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="72" font-weight="900" fill="#111111">{m}</text>
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <rect width="1200" height="340" fill="#EEE9DF"/>
+  <rect x="44" y="36" width="1112" height="268" rx="28" fill="#111111"/>
+  <rect x="32" y="24" width="1112" height="268" rx="28" fill="#FFFDF5" stroke="#111111" stroke-width="6"/>
+  <text x="72" y="78" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="20" font-weight="700" fill="#5a544a">{i:02d} / Selected work</text>
+  <text x="72" y="140" font-family="'Archivo Black','Arial Black',sans-serif" font-size="44" font-weight="900" fill="#111111">{t}</text>
+  <text x="72" y="186" font-family="Tahoma,sans-serif" font-size="23" font-weight="700" fill="#5a544a">{s}</text>
+  <rect x="77" y="221" width="164" height="52" rx="26" fill="#111111"/>
+  <rect x="72" y="216" width="164" height="52" rx="26" fill="#B8E6B8" stroke="#111111" stroke-width="4"/>
+  <text x="154" y="251" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="24" font-weight="800" fill="#111111">{btn} ↗</text>
+  <rect x="920" y="58" width="184" height="200" rx="24" fill="#0B2E2A" stroke="#111111" stroke-width="5"/>
+  <circle cx="1012" cy="158" r="72" fill="{pastel}" stroke="#111111" stroke-width="4"/>
+  <text x="1012" y="180" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="48" font-weight="900" fill="#111111">{m}</text>
 </svg>
 '''
     (OUT / f"{slug}-card.svg").write_text(svg)
