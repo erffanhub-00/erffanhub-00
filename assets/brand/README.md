@@ -17,13 +17,12 @@ hard shadows, pastels), kept here so they are always reachable.
 | `profile-bot.png` | Bridge bot profile photo |
 | `github-banner.png` | GitHub banner (PNG version) |
 | `cheat-terminal-cover.png` | Cheat Terminal post cover |
-| `net-tester-cover.png` | Net Tester post cover |
 | `website-cover.png` | Website post cover |
 | `make-assets.py` | Generator for profile photos and banners |
 | `make-channel-covers.py` | Generator for welcome and cheat-sheet covers |
 | `make-dead-signal-cover.py` | Generator for the DEAD SIGNAL cover |
 | `make-more-covers.py` | Generator for post-bot, music player and Omarchy covers |
-| `make-more-covers2.py` | Generator for cheat-terminal, net-tester and website covers |
+| `make-more-covers2.py` | Generator for cheat-terminal and website covers |
 
 Posts about a project or gist reuse that project/gist's main banner.
 A separate cover is made only when needed.

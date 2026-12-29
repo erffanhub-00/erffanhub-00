@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Covers: cheat-terminal, net-tester, website posts."""
+"""Covers: cheat-terminal and website posts."""
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -53,20 +53,6 @@ def cheat():
     print("cheat-terminal-cover.png")
 
 
-def net():
-    img, d = base("#B8E8E8")
-    chip(d, "#Tools")
-    icon_card(d)
-    for i, h in enumerate([50, 90, 130, 170]):
-        x = 140 + i * 48
-        d.rounded_rectangle([x, 470 - h, x + 32, 470], radius=8,
-                            fill="#8DFFB0", outline=INK, width=4)
-    fa(d, (1080, 210), "شبکه‌ات رو تست کن", 64)
-    fa(d, (1080, 320), "پینگ، سرعت و سلامت اتصال، یکجا", 36, MUTED, False)
-    img.save(OUT / "net-tester-cover.png")
-    print("net-tester-cover.png")
-
-
 def site():
     img, d = base("#FADD7C")
     chip(d, "#Showcase")
@@ -80,4 +66,4 @@ def site():
 
 
 if __name__ == "__main__":
-    cheat(); net(); site()
+    cheat(); site()
