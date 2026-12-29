@@ -64,22 +64,12 @@ Free Skyroom-like virtual classroom — whiteboard, PDF/image display and live v
 <tr>
 <td width="50%" valign="top">
 
-### 📡 [net-tester](https://github.com/erffanhub-00/net-tester)
-Go GUI network tester — live ping graph, editable targets, bulk import and ranking. Windows first.
-
-[![⬇_Download](https://img.shields.io/badge/⬇_Download-Releases-0EA5E9?style=for-the-badge)](https://github.com/erffanhub-00/net-tester/releases)
-
-</td>
-<td width="50%" valign="top">
-
 ### ⌨️ [cheat-terminal](https://github.com/erffanhub-00/cheat-terminal)
 Linux, PowerShell, Docker and Git cheat sheets inside a fast terminal browser. Go, SQLite and Bubbletea.
 
 [![⬇_Download](https://img.shields.io/badge/⬇_Download-Releases-0EA5E9?style=for-the-badge)](https://github.com/erffanhub-00/cheat-terminal/releases)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🌍 [web-cheat-terminal](https://github.com/erffanhub-00/web-cheat-terminal)
@@ -88,6 +78,8 @@ The same cheat sheets in the browser — live search, categories, favourites and
 [![▶_Live](https://img.shields.io/badge/▶_Live-Open_App-22C55E?style=for-the-badge)](https://web-cheat-terminal.erffanhub.workers.dev)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🩸 [blood-test-explainer](https://github.com/erffanhub-00/blood-test-explainer)
@@ -96,8 +88,6 @@ Lab results explained in simple Persian — only the numbers on the sheet, no di
 [![▶_Live](https://img.shields.io/badge/▶_Live-Open_App-E11D48?style=for-the-badge)](https://blood-test-explainer.erffanhub.workers.dev/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🔄 [gist-sync](https://github.com/erffanhub-00/gist-sync)
@@ -106,6 +96,8 @@ Manage all your GitHub Gists from one folder — arrow-key menu, auto sync with 
 [![◆_Source](https://img.shields.io/badge/◆_Source-View_Code-111827?style=for-the-badge)](https://github.com/erffanhub-00/gist-sync)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🔤 [KeyLayoutFixer](https://github.com/erffanhub-00/KeyLayoutFixer-Ultimate)
@@ -114,8 +106,6 @@ Cross-platform Persian/English keyboard layout converter — a `klf` terminal to
 [![⬇_Download](https://img.shields.io/badge/⬇_Download-Releases-0EA5E9?style=for-the-badge)](https://github.com/erffanhub-00/KeyLayoutFixer-Ultimate/releases)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🚀 [worker-auto-deploy](https://github.com/erffanhub-00/worker-auto-deploy)
@@ -124,6 +114,8 @@ One shared auto-deploy flow for Cloudflare Workers — onboard a repo once, then
 [![◆_Source](https://img.shields.io/badge/◆_Source-View_Code-111827?style=for-the-badge)](https://github.com/erffanhub-00/worker-auto-deploy)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🤖 [erffanhub-bot](https://github.com/erffanhub-00/erffanhub-bot)
@@ -132,8 +124,6 @@ The Erffan Hub Telegram bot — a clean start-message signpost to the channel, g
 [![◆_Source](https://img.shields.io/badge/◆_Source-View_Code-111827?style=for-the-badge)](https://github.com/erffanhub-00/erffanhub-bot)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📟 [Website-Status-Checker](https://github.com/erffanhub-00/Website-Status-Checker)
@@ -142,25 +132,6 @@ Lightweight live status page — checks a list of sites and shows up/down at a g
 [![▶_Live](https://img.shields.io/badge/▶_Live-Open_Page-22C55E?style=for-the-badge)](https://erffanhub-00.github.io/Website-Status-Checker/)
 
 </td>
-<td width="50%" valign="top">
-
-### 🛠️ [server-tester](https://github.com/erffanhub-00/server-tester)
-Legacy PowerShell network tester — ping, TCP, HTTP, DNS and real TLS validation. Merged into net-tester, kept for the record.
-
-[![◆_Source](https://img.shields.io/badge/◆_Source-View_Code-111827?style=for-the-badge)](https://github.com/erffanhub-00/server-tester)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📶 [Network-Ping-Pro](https://github.com/erffanhub-00/Network-Ping-Pro)
-Legacy Python network diagnostics with a 0–100 health score. Merged into net-tester, kept for the record.
-
-[![◆_Source](https://img.shields.io/badge/◆_Source-View_Code-111827?style=for-the-badge)](https://github.com/erffanhub-00/Network-Ping-Pro)
-
-</td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -191,7 +162,6 @@ Like taking systems apart too? Say hi on [Telegram](https://t.me/erffan_hub) or 
 - 🎧 **[telegram-music-player](https://github.com/erffanhub-00/telegram-music-player)** — کانال‌های تلگرام به موزیک‌پلیر وب تبدیل می‌شن؛ ایندکس سر جا، جست‌وجو و پلی‌لیست، روی ربات و حساب کلودفلر خود کاربر.
 - 🌐 **[website-erffan](https://github.com/erffanhub-00/website-erffan)** — پورتفولیوی دوزبانه‌ام با سینک زنده پروژه‌ها و گیست‌ها از گیت‌هاب. [نسخه زنده](https://website-erffan.erffanhub.workers.dev/)
 - 🎓 **free-classroom** — کلاس مجازی رایگان شبیه اسکای‌روم: تخته، نمایش PDF و عکس و صدای زنده، روی پلن رایگان کلودفلر. [نسخه زنده](https://free-classroom.erffanhub.workers.dev/)
-- 📡 **[net-tester](https://github.com/erffanhub-00/net-tester)** — تست شبکه گرافیکی با Go: پینگ زنده، هدف‌های قابل ویرایش و رتبه‌بندی.
 - ⌨️ **[cheat-terminal](https://github.com/erffanhub-00/cheat-terminal)** — چیت‌شیت‌های لینوکس، پاورشل، داکر و گیت داخل ترمینال سریع، با Go و SQLite.
 - 🌍 **[web-cheat-terminal](https://github.com/erffanhub-00/web-cheat-terminal)** — همان چیت‌شیت‌ها در مرورگر: جست‌وجوی زنده، دسته‌بندی، علاقه‌مندی و تاریخچه، بدون نصب. [نسخه زنده](https://web-cheat-terminal.erffanhub.workers.dev)
 - 🩸 **[blood-test-explainer](https://github.com/erffanhub-00/blood-test-explainer)** — توضیح ساده فارسی برگه آزمایش، فقط با اعداد روی همان برگه؛ بدون تشخیص و توصیه درمانی. [نسخه زنده](https://blood-test-explainer.erffanhub.workers.dev/)
@@ -200,8 +170,6 @@ Like taking systems apart too? Say hi on [Telegram](https://t.me/erffan_hub) or 
 - 🚀 **[worker-auto-deploy](https://github.com/erffanhub-00/worker-auto-deploy)** — یک جریان دیپلوی خودکار مشترک برای ورکرهای کلودفلر؛ یک بار وصل کن، بعد هر پوش خودش دیپلوی می‌شود.
 - 🤖 **[erffanhub-bot](https://github.com/erffanhub-00/erffanhub-bot)** — ربات تلگرام ارفان هاب؛ تابلوی راهنمای تمیز به کانال، گروه و کامینیوتی.
 - 📟 **[Website-Status-Checker](https://github.com/erffanhub-00/Website-Status-Checker)** — صفحه وضعیت سبک و زنده؛ لیستی از سایت‌ها را چک می‌کند و بالا یا پایین بودنشان را نشان می‌دهد. [نسخه زنده](https://erffanhub-00.github.io/Website-Status-Checker/)
-- 🛠️ **[server-tester](https://github.com/erffanhub-00/server-tester)** — تست‌کننده شبکه قدیمی با پاورشل؛ در net-tester ادغام شد و برای سابقه مانده است.
-- 📶 **[Network-Ping-Pro](https://github.com/erffanhub-00/Network-Ping-Pro)** — عیب‌یابی شبکه قدیمی با پایتون و امتیاز سلامت ۰ تا ۱۰۰؛ در net-tester ادغام شد و برای سابقه مانده است.
 
 ## 🌱 مأموریت فعلی
 
