@@ -126,10 +126,10 @@ The Erffan Hub Telegram bot — a clean start-message signpost to the channel, g
 </td>
 <td width="50%" valign="top">
 
-### 📟 [Website-Status-Checker](https://github.com/erffanhub-00/Website-Status-Checker)
-Lightweight live status page — checks a list of sites and shows up/down at a glance.
+### 🔁 [sync-all](https://github.com/erffanhub-00/sync-all)
+Safe terminal sync for all your GitHub repos — scan, report, clone the missing, pull and push with confirmation. The old `pull-all` and `clone-new` live complete under `legacy/`.
 
-[![▶_Live](https://img.shields.io/badge/▶_Live-Open_Page-22C55E?style=for-the-badge)](https://erffanhub-00.github.io/Website-Status-Checker/)
+[![⬇_Download](https://img.shields.io/badge/⬇_Download-Releases-0EA5E9?style=for-the-badge)](https://github.com/erffanhub-00/sync-all/releases)
 
 </td>
 </tr>
@@ -169,7 +169,7 @@ Like taking systems apart too? Say hi on [Telegram](https://t.me/erffan_hub) or 
 - 🔤 **[KeyLayoutFixer](https://github.com/erffanhub-00/KeyLayoutFixer-Ultimate)** — مبدل چیدمان صفحه‌کلید فارسی و انگلیسی برای همه سیستم‌ها، با ابزار ترمینال و حالت سینی سیستم.
 - 🚀 **[worker-auto-deploy](https://github.com/erffanhub-00/worker-auto-deploy)** — یک جریان دیپلوی خودکار مشترک برای ورکرهای کلودفلر؛ یک بار وصل کن، بعد هر پوش خودش دیپلوی می‌شود.
 - 🤖 **[erffanhub-bot](https://github.com/erffanhub-00/erffanhub-bot)** — ربات تلگرام ارفان هاب؛ تابلوی راهنمای تمیز به کانال، گروه و کامینیوتی.
-- 📟 **[Website-Status-Checker](https://github.com/erffanhub-00/Website-Status-Checker)** — صفحه وضعیت سبک و زنده؛ لیستی از سایت‌ها را چک می‌کند و بالا یا پایین بودنشان را نشان می‌دهد. [نسخه زنده](https://erffanhub-00.github.io/Website-Status-Checker/)
+- 🔁 **[sync-all](https://github.com/erffanhub-00/sync-all)** — سینک امن همه ریپوهای گیت‌هاب از ترمینال: اسکن و گزارش، کلون گمشده‌ها، پول و پوش با تأیید. ابزارهای قدیمی `pull-all` و `clone-new` کامل زیر `legacy/` هستن.
 
 ## 🌱 مأموریت فعلی
 
