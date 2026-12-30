@@ -124,6 +124,14 @@ Safe terminal sync for all your GitHub repos — scan, report, clone the missing
 [![⬇_Download](https://img.shields.io/badge/⬇_Download-Releases-0EA5E9?style=for-the-badge)](https://github.com/erffanhub-00/sync-all/releases)
 
 </td>
+<td width="50%" valign="top">
+
+### 🎙️ [voice-type](https://github.com/erffanhub-00/voice-type)
+Tiny offline voice typing for Windows — speak and it types at your cursor, in Persian and 70+ languages, powered by TinyASR. Portable, no account, no cloud.
+
+[![⬇_Download](https://img.shields.io/badge/⬇_Download-Releases-0EA5E9?style=for-the-badge)](https://github.com/erffanhub-00/voice-type/releases)
+
+</td>
 </tr>
 </table>
 
@@ -161,6 +169,7 @@ Like taking systems apart too? Say hi on [Telegram](https://t.me/erffan_hub) or 
 - 🚀 **[worker-auto-deploy](https://github.com/erffanhub-00/worker-auto-deploy)** — یک جریان دیپلوی خودکار مشترک برای ورکرهای کلودفلر؛ یک بار وصل کن، بعد هر پوش خودش دیپلوی می‌شود.
 - 🤖 **[erffanhub-bot](https://github.com/erffanhub-00/erffanhub-bot)** — ربات تلگرام ارفان هاب؛ تابلوی راهنمای تمیز به کانال، گروه و کامینیوتی.
 - 🔁 **[sync-all](https://github.com/erffanhub-00/sync-all)** — سینک امن همه ریپوهای گیت‌هاب از ترمینال: اسکن و گزارش، کلون گمشده‌ها، پول و پوش با تأیید. ابزارهای قدیمی `pull-all` و `clone-new` کامل زیر `legacy/` هستن.
+- 🎙️ **[voice-type](https://github.com/erffanhub-00/voice-type)** — تایپ صوتی کوچک و آفلاین برای ویندوز: حرف بزن، سر نشانگر تایپ می‌شه؛ فارسی و بیش از ۷۰ زبان با TinyASR، پورتابل و بدون حساب و ابر.
 
 ## 🌱 مأموریت فعلی
 
