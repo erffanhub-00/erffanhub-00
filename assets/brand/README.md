@@ -18,6 +18,16 @@ hard shadows, pastels), kept here so they are always reachable.
 | `github-banner.png` | GitHub banner (PNG version) |
 | `cheat-terminal-cover.png` | Cheat Terminal post cover |
 | `website-cover.png` | Website post cover |
+| `echonote-cover.png` | EchoNote post cover |
+| `voicetype-cover.png` | VoiceType post cover |
+| `sync-all-cover.png` | sync-all post cover |
+| `gist-sync-cover.png` | gist-sync post cover |
+| `keylayout-cover.png` | KeyLayoutFixer post cover |
+| `webcheat-cover.png` | Web Cheat Terminal post cover |
+| `autodeploy-cover.png` | Worker Auto Deploy post cover |
+| `hubbot-cover.png` | Erffan Hub bot post cover |
+| `hermes-cover.png` | Hermes guide post cover |
+| `tree-cover.png` | Tree prompt post cover |
 | `make-assets.py` | Generator for profile photos and banners |
 | `make-channel-covers.py` | Generator for welcome and cheat-sheet covers |
 | `make-dead-signal-cover.py` | Generator for the DEAD SIGNAL cover |
